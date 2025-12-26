@@ -12,6 +12,14 @@ public class Main {
         }
         System.out.print("BST: ");
         bst.inorder(bst.root);
-        System.out.println("Tree Size: "+bst.size());
+        System.out.println("\nTree Size: "+bst.size());
+        System.out.println("Enter the element to be searched: ");
+        int search= sc.nextInt();
+        if (bst.search(bst.root,search)) {
+            System.out.println("Element "+search+" is found.");
+        }
+        else {
+            System.out.println("Element "+search+" is not found.");
+        }
     }
 }

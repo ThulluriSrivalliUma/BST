@@ -24,6 +24,20 @@ public class BST {
         }
         return current;
     }
+    boolean search(MyNode node,int key) {
+        if (node==null) {
+            return false;
+        }
+        if (node.key==key) {
+            return true;
+        }
+        if (key<node.key){
+            return search(node.left,key);
+        }
+        else {
+            return search(node.right,key);
+        }
+    }
     void inorder(MyNode node) {
         if (node!=null) {
             inorder(node.left);
