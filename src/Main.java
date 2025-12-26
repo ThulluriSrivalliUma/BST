@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        BST bst=new BST();
+        System.out.println("Enter the number of nodes: ");
+        int n=sc.nextInt();
+        System.out.println("Enter the elements: ");
+        for(int i=0;i<n;i++){
+            bst.add(sc.nextInt());
+        }
+        System.out.print("BST: ");
+        bst.inorder(bst.root);
+    }
+}
