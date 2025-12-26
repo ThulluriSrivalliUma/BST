@@ -12,5 +12,6 @@ public class Main {
         }
         System.out.print("BST: ");
         bst.inorder(bst.root);
+        System.out.println("Tree Size: "+bst.size());
     }
 }

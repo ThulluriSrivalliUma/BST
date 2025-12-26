@@ -4,7 +4,14 @@ public class BST {
         MyNode newNode=new MyNode(key);
         root=add(root,newNode);
     }
-
+    int size() {
+        return treeSize(root);
+    }
+    private int treeSize(MyNode node) {
+        if (node==null)
+            return 0;
+        return 1+treeSize(node.left)+treeSize(node.right);
+    }
     private MyNode add(MyNode current,MyNode newNode) {
         if (current==null) {
             return newNode;
